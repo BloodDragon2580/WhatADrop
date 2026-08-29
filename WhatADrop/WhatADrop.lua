@@ -98,24 +98,21 @@ function WhatADropItemLevel(mlvl)
     mlvl = tonumber(mlvl)
     if not mlvl then return "" end
 
+    -- Midnight Season 2 (2026) - End-of-dungeon loot
     if mlvl == 0 then
-        return "246"
+        return "292"
     elseif mlvl == 2 or mlvl == 3 then
-        return "250"
-    elseif mlvl == 4 or mlvl == 5 then
-        return "256"
+        return "295"
+    elseif mlvl == 4 then
+        return "298"
+    elseif mlvl == 5 then
+        return "302"
     elseif mlvl == 6 or mlvl == 7 then
-        return "259"
+        return "305"
     elseif mlvl == 8 or mlvl == 9 then
-        return "263"
-    elseif mlvl == 10 or mlvl == 11 then
-        return "266"
-    elseif mlvl >= 12 and mlvl <= 14 then
-        return "269"
-    elseif mlvl >= 15 and mlvl <= 17 then
-        return "272"
-    elseif mlvl >= 18 then
-        return "276"
+        return "308"
+    elseif mlvl >= 10 then
+        return "311"
     else
         return ""
     end
@@ -125,22 +122,19 @@ function MythicWeeklyLootItemLevel(mlvl)
     mlvl = tonumber(mlvl)
     if not mlvl then return "" end
 
-    if mlvl == 2 or mlvl == 3 then
-        return "259"
+    -- Midnight Season 2 (2026) - Great Vault
+    if mlvl == 0 then
+        return "302"
+    elseif mlvl == 2 or mlvl == 3 then
+        return "305"
     elseif mlvl == 4 or mlvl == 5 then
-        return "263"
-    elseif mlvl == 6 or mlvl == 7 then
-        return "269"
-    elseif mlvl == 8 or mlvl == 9 then
-        return "269"
-    elseif mlvl == 10 or mlvl == 11 then
-        return "272"
-    elseif mlvl >= 12 and mlvl <= 14 then
-        return "276"
-    elseif mlvl >= 15 and mlvl <= 17 then
-        return "279"
-    elseif mlvl >= 18 then
-        return "282"
+        return "308"
+    elseif mlvl == 6 then
+        return "311"
+    elseif mlvl == 7 or mlvl == 8 or mlvl == 9 then
+        return "315"
+    elseif mlvl >= 10 then
+        return "318"
     else
         return ""
     end
